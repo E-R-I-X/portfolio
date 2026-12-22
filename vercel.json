@@ -1,0 +1,1 @@
+{"headers":[{"source":"/(.*).(jpg|woff2|json|png)","headers":[{"key":"Cache-Control","value":"public, max-age=604800"}]}]}
